@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Belleze 页面与报告库</title>
+  <style>
+    :root{color-scheme:light;--ink:#252a25;--muted:#586052;--sage:#6f7460;--clay:#a08062;--paper:#f5f3ec;--line:#d8d3c6}
+    *{box-sizing:border-box} body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif} a{color:inherit} a:focus-visible{outline:3px solid #3a543c;outline-offset:4px}
+    header{background:#303630;color:#fff;padding:24px max(6vw,24px) 76px} nav{display:flex;align-items:center;justify-content:space-between;gap:20px;max-width:1120px;margin:auto} .brand{font-weight:750;letter-spacing:.12em;font-size:14px} nav a{color:#fff;text-decoration:none;margin-left:24px} .hero{max-width:1120px;margin:76px auto 0;display:grid;grid-template-columns:1.4fr 1fr;gap:48px;align-items:end} .eyebrow{text-transform:uppercase;letter-spacing:.16em;color:#d3cfbd;font-size:13px} h1{font-size:clamp(2.5rem,6vw,5rem);line-height:1.05;letter-spacing:-.04em;margin:18px 0} .intro{max-width:34rem;color:#e0e2d9;font-size:1.1rem}.hero-note{border-left:1px solid #8a9386;padding-left:24px;color:#e0e2d9}
+    main{max-width:1120px;margin:auto;padding:0 24px 80px}.toolbar{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:42px 0 28px} .toolbar h2{margin:0;font-size:1.8rem} .count{color:var(--muted)} .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.category{background:white;border:1px solid var(--line);border-radius:18px;padding:30px;min-height:270px;display:flex;flex-direction:column}.label{font-size:.85rem;letter-spacing:.12em;color:var(--muted);font-weight:700}.category h3{font-size:1.7rem;margin:16px 0 6px}.category p{color:var(--muted);max-width:32rem}.category a{margin-top:auto;align-self:start;padding:10px 18px;border-radius:999px;text-decoration:none;background:#e4e8dd;color:#283a29;font-weight:700}.category:nth-child(2) a{background:#f0e3d8;color:#583f2d}.empty{margin:45px 0 0;padding:22px 26px;border-left:4px solid var(--sage);background:#e9eae2;color:#424a3e} footer{max-width:1120px;margin:auto;padding:25px 24px 45px;color:var(--muted);border-top:1px solid var(--line)} @media(max-width:700px){.hero,.grid{grid-template-columns:1fr}.hero{margin-top:55px;gap:20px}.hero-note{display:none}header{padding-bottom:50px}nav a{margin-left:14px}.category{min-height:235px}}
+  </style>
+</head>
+<body>
+<header><nav aria-label="主导航"><span class="brand">BELLEZE · LIBRARY</span><div><a href="#reports">HTML 报告</a><a href="#pages">网页页面</a></div></nav><div class="hero"><div><div class="eyebrow">A home for ideas &amp; work</div><h1>页面与报告，<br>一处收藏。</h1><p class="intro">整理 Belleze 的分析报告和网页作品，让每一份成果都容易找到、打开和分享。</p></div><p class="hero-note">一个清晰的入口，连接日常研究、报告与页面项目。</p></div></header>
+<main><div class="toolbar"><h2>浏览内容</h2><span class="count">两个分类</span></div><div class="grid"><section class="category" id="reports"><span class="label">01 / REPORTS</span><h3>HTML 报告</h3><p>经营分析、竞品研究和内容策略等报告，集中归档在这里。</p><a href="reports/">查看报告</a></section><section class="category" id="pages"><span class="label">02 / PAGES</span><h3>网页页面</h3><p>选购指南、专题页面与其他网页作品，按项目整理。</p><a href="pages/">查看页面</a></section></div><div class="empty">页面库已准备好。添加第一份报告或页面后，对应分类中就会显示入口。</div></main>
+<footer>Belleze · 页面与报告库</footer>
+</body></html>
